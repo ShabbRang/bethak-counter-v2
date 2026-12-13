@@ -18,7 +18,9 @@ export default function Display() {
         <div role="status">Connecting to shared counter...</div>
       ) : (
         <>
-          <div className="clock">{time.toLocaleTimeString()}</div>
+          <div className="clock">
+            {time.toLocaleTimeString([], { hour12: false })}
+          </div>
 
           <div className="display-content">
             <h1 className="title">واجبات بيضضهك</h1>
