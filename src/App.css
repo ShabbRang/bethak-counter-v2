@@ -1,0 +1,349 @@
+@font-face {
+  font-family: "Al-Kanz";
+  src: url("./fonts/AlKanz.ttf");
+}
+
+body {
+  margin: 0;
+  font-family: "Al-Kanz", sans-serif;
+}
+
+/* DISPLAY */
+.display-container {
+  height: 100vh;
+  width: 100vw;
+  background: #c3d9f5; /* lighter comfortable blue */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #0f3d63;
+  padding: 2vw;
+  box-sizing: border-box;
+}
+
+.display-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(-5%); /* raises everything a bit */
+}
+
+.family{
+  color: rgb(23, 122, 10);
+}
+
+.clock {
+  position: absolute;
+  top: 1vw;
+  right: 2vw;
+  font-family: sans-serif;
+  font-size: clamp(40px, 7vh, 120px);
+  font-weight: bold;
+}
+
+.title {
+  font-size: clamp(50px, 15vh, 150px);
+  margin-bottom: 1.5vh;
+}
+
+.group-display {
+  font-size: clamp(50px, 16vh, 110px);
+  font-weight: bold;
+  margin-bottom: 3vh;
+  text-align: center;
+  /* background-color: yellow; */
+  border-radius: 10%;
+  color: blue;
+  width: 30vw;
+  /* display: flex;
+  align-items: center;
+  align-content: center; */
+}
+
+.boxes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(20px, 5vw, 80px);
+  justify-content: center;
+  width: 100%;
+}
+
+.main-box{
+  color: red;
+}
+
+.gender{
+  font-size:6vh;
+}
+
+.box {
+  background: white;
+  padding: clamp(20px, 1vh, 30px) clamp(30px, 4vw, 50px);
+  border-radius: 12px;
+  text-align: center;
+  flex: 1 1 200px;
+  max-width: 600px;
+  min-width: 200px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  font-size: 15vh;
+  font-weight: bold;
+}
+
+.box-label {
+  font-size: clamp(20px, 8vh, 60px);
+  margin-bottom: 1.5vh;
+}
+
+
+.box-value {
+  font-size: clamp(50px, 15vh, 160px);
+  font-weight: bold;
+}
+
+/* CONTROL PANEL */
+.control-container {
+  padding: clamp(20px, 3vw, 40px);
+  max-width: 600px;
+  margin: 2vh auto;
+  background: #f0f6fc; /* lighter modern background */
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  font-family: "Al-Kanz", sans-serif;
+}
+
+.inbox{
+  font-family: sans-serif;
+}
+
+.database-error {
+  padding: 12px;
+  border: 1px solid #b00020;
+  border-radius: 8px;
+  color: #b00020;
+  background: #fff;
+  font-family: sans-serif;
+}
+
+/* Header */
+.control-container h2 {
+  text-align: center;
+  margin-bottom: 2vh;
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: bold;
+  color: #0f3d63;
+}
+
+/* Current total display */
+.control-display {
+  font-size: clamp(24px, 4vw, 36px);
+  text-align: center;
+  margin-bottom: 2vh;
+  font-weight: bold;
+  color: #1e88e5;
+}
+
+/* Input Groups */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5vh;
+}
+
+.input-group label {
+  font-size: clamp(14px, 2vw, 20px);
+  font-weight: 600;
+  color: #0f3d63;
+}
+
+.input-group input,
+.input-group select {
+  padding: 0.6em 1em;
+  font-size: clamp(14px, 2vw, 18px);
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #1e88e5;
+  box-shadow: 0 0 8px rgba(30, 136, 229, 0.3);
+  outline: none;
+}
+
+/* Minus button */
+.minus-btn {
+  font-size: clamp(20px, 3vw, 28px);
+  padding: 0.5em 1em;
+  margin: 1vh 0;
+  cursor: pointer;
+  border-radius: 10px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.minus-btn:hover {
+  background: #1565c0;
+  transform: scale(1.05);
+}
+
+/* Group input + add button */
+.group-input {
+  display: flex;
+  gap: 1vw;
+  flex-wrap: wrap;
+  margin-bottom: 1vh;
+}
+
+.group-input input {
+  flex: 1;
+  border-radius: 8px;
+  padding: 0.5em;
+  font-size: clamp(14px, 2vw, 18px);
+}
+
+.group-input button {
+  padding: 0.5em 1em;
+  font-size: clamp(14px, 2vw, 16px);
+  border-radius: 8px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.group-input button:hover {
+  background: #064081;
+  transform: scale(1.05);
+}
+
+/* Chips container */
+.chips-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5vw;
+  margin-top: 1vh;
+}
+
+.chip {
+  background: #1e88e5;
+  color: white;
+  padding: 0.4em 0.8em;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  cursor: pointer;
+  font-size: clamp(12px, 1.5vw, 18px);
+  transition: all 0.2s ease;
+}
+
+.chip:hover {
+  background: #1565c0;
+  transform: scale(1.05);
+}
+
+.active-chip {
+  background: #051d41;
+}
+
+/* MULTI COLUMN CONTROL – LAPTOP & ABOVE */
+@media (min-width: 1024px) {
+  .control-container {
+    max-width: 1200px;
+  }
+
+  .control-sections {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .section {
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+
+  .control-display {
+    grid-column: span 4;
+    margin-bottom: 8px;
+  }
+
+  .input-group label {
+    font-size: 13px;
+  }
+
+  .input-group input,
+  .input-group select {
+    font-size: 14px;
+    padding: 6px 8px;
+  }
+
+  .minus-btn {
+    width: 100%;
+    font-size: 22px;
+    margin-top: 8px;
+  }
+
+  .chips-container {
+    gap: 6px;
+  }
+}
+
+/* MULTI COLUMN CONTROL – LAPTOP & ABOVE */
+@media (min-width: 1024px) {
+  .control-container {
+    max-width: 1200px;
+  }
+
+  .control-sections {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .section {
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+
+  .control-display {
+    grid-column: span 4;
+    margin-bottom: 8px;
+  }
+
+  .input-group label {
+    font-size: 13px;
+  }
+
+  .input-group input,
+  .input-group select {
+    font-size: 14px;
+    padding: 6px 8px;
+  }
+
+  .minus-btn {
+    width: 100%;
+    font-size: 22px;
+    margin-top: 8px;
+  }
+
+  .chips-container {
+    gap: 6px;
+  }
+}
+
